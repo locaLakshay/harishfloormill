@@ -1,0 +1,177 @@
+@media only screen and (max-width: 991px) { 
+    /* header css start */
+    .navbar-toggler {
+        position: absolute;
+    }
+    .navbar-brand img {
+        max-height: 120px;
+    }
+        div#navbarNav 
+ {
+    position: absolute;
+    top: 85px;
+    left: 0;
+    width: 100%;
+    background: #ffffff;
+    box-shadow: 0 0px 7px -3px #000000;
+    z-index: 1111;
+}
+.navbar-nav {
+    gap: 14px; 
+    padding: 10px 30px;
+}
+    /* header css close */
+
+}
+
+
+@media only screen and (max-width: 767px) {
+    /* home css start */
+ 
+ .product-hero {
+    background-color: white;
+    text-align: center;
+    padding-top: 80px;
+}
+.phone-btn { 
+    padding: 6px 15px; 
+    gap: 5px;
+    font-size: 14px;
+}
+.navbar-brand img {
+    max-height: 110px;
+}
+.navbar-brand-center { 
+    transform: translate(-50%, 0%);
+}
+.navbar-toggler {
+    position: absolute;
+}
+.main_header { 
+    padding: 20px 0 40px 0; 
+}
+
+.hero-image, .hero-content {
+    width: 100%;
+    height: auto;
+}
+    .hero-content {
+        padding: 70px 20px 40px 20px;
+    }
+    .hero-content h1 {
+        font-size: 32px; 
+        margin-bottom: 6px;
+    }
+    .hero-content p { 
+        margin-bottom: 10px;
+    }
+    .hero-content .btn { 
+        padding: 8px 24px; 
+        font-size: 14px;
+    }
+    .hero_row {
+        height: 100%;
+    }
+
+
+
+    .about-section {
+        padding: 40px 0; 
+    }
+    .about-card-logo {
+        margin: 0;
+    }
+    .about-section h2 { 
+        margin-bottom: 20px; 
+        font-size: 2rem;
+    } 
+    .card_col {
+        height: auto;
+    }
+    .about-card {
+        padding: 20px 18px;
+    }
+
+
+    .products-section {
+        padding: 40px 0; 
+    }
+    .products-section > .container > p { 
+        margin-bottom: 20px;
+    }
+    .product-image-container {
+        height: auto;
+    }
+    .products-section h2 {
+        margin-bottom: 6px;
+        font-size: 32px;
+    }
+    
+
+
+    .testimonials-section h2 {
+        font-size: 2rem;
+        margin: 0;
+    }
+    .testimonial-card { 
+        padding-top: 20px;
+    }
+    .testimonial-text {
+        font-size: 20px; 
+        padding: 0 10px;
+    }
+    .testimonial-text::before , .testimonial-text::after {
+        font-size: 5rem;
+    }
+
+
+
+
+
+    .footer-top-row {
+        display: block; 
+    }
+    .footer-links-section {
+        gap: 16px;
+        margin-bottom: 16px;
+    }
+    .footer-links-section a {
+        font-size: 14px; 
+    }
+    .footer-contact-section { 
+        gap: 10px; 
+        margin-bottom: 10px;
+        display: block;
+        
+    }
+    .footer-contact-item{
+        padding-bottom: 12px;
+    }
+/* home css close */
+
+/* product page css start */
+section.hero.hero_inner {
+    padding: 0;
+}
+.hero_inner .hero-content {
+    padding: 70px 20px 0px 20px;
+}
+.newsletter-section {
+    padding: 40px 0;
+}
+/* product page css close */
+/* contact page css start */
+    section.hero.hero_inner {
+        padding: 70px 20px 20px 20px;
+    }
+    .contact-form { 
+        margin-bottom: 30px;
+    }
+/* contact page css close */
+
+/* about css start */
+.value-card {
+    padding: 0;
+}
+
+}
